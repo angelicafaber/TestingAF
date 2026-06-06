@@ -1,0 +1,14 @@
+{
+  "name": "testingaf-code-scanning-sample",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Intentionally vulnerable sample app for GitHub code scanning demos.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "sqlite3": "5.1.7"
+  }
+}
